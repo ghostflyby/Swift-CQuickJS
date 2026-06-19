@@ -82,7 +82,7 @@ jobs:
             platform: visionos-simulator-x86_64
     steps:
       - name: Checkout packaging repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Resolve upstream ref
         id: resolve-upstream
@@ -98,7 +98,7 @@ jobs:
           echo "ref=${ref}" >> "${GITHUB_OUTPUT}"
 
       - name: Checkout upstream QuickJS-NG
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           repository: ${{ inputs.upstream_repo }}
           ref: ${{ steps.resolve-upstream.outputs.ref }}
@@ -136,7 +136,7 @@ jobs:
     runs-on: macos-14
     steps:
       - name: Checkout packaging repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Download slices
         uses: actions/download-artifact@v8
