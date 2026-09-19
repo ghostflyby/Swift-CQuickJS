@@ -19,13 +19,13 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "CQuickJSStatic",
-            url: "https://github.com/ghostflyby/Swift-CQuickJS/releases/download/0.16.2-pack.1/cquickjs-static.xcframework.zip",
-            checksum: "7eec3c06264048323a3a2ad4ddc5ccd59a01f0989cb6388a56c0532960e1aba6"
+            url: "https://github.com/ghostflyby/Swift-CQuickJS/releases/download/0.17.0-pack.1/cquickjs-static.xcframework.zip",
+            checksum: "2a4f581d5c7a488b6333b8e4924881914b1dff633b973d263d2c31d2e7af9f78"
         ),
         .binaryTarget(
             name: "CQuickJSDynamic",
-            url: "https://github.com/ghostflyby/Swift-CQuickJS/releases/download/0.16.2-pack.1/cquickjs-dynamic.xcframework.zip",
-            checksum: "8a53e07985f3a6d03b35f4e5a6ab1f103db42059eea92bd3a6d866bba412e45b"
+            url: "https://github.com/ghostflyby/Swift-CQuickJS/releases/download/0.17.0-pack.1/cquickjs-dynamic.xcframework.zip",
+            checksum: "ed181b04731ed13d48412fa934848edfbafa5f2333d0402ca9a976e7c6c49a00"
         ),
         .systemLibrary(
             name: "CQuickJSSystem",
